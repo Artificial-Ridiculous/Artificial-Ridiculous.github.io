@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "常见数据结构API"
+date:   2026-12-31 18:07:00 +0800
+category: Java
+---
+
+## 常用容器对照
+
+| API | new | 添加 | 取出 | 查看 | 判别 |
+|-|-|-|-|-|-|
+| 栈Stack | 因为stack是同一端进出，只能用Deque<br>但是不用Deque的双端进出功能，严格限制同一端进出<br>`Deque<Integer> stack = new ArrayDeque<>();` | push | pop | peek | isEmpty/size |
+| 队列Queue | 队列和堆都是一侧进另一侧出，符合队列语义<br>只是队列是依据先来后到<br>`Deque<Integer> queue = new ArrayDeque<>();`<br>`Queue<Integer> queue = new ArrayDeque<>();`<br>两种写法都可以 | offer | poll | peek | isEmpty/size |
+| 堆Heap<br>又叫优先队列 | 队列和堆都是一侧进另一侧出，符合队列语义<br>只是堆是依据值的大小<br>默认小顶堆<br>`Queue<Integer> minHeap = new PriorityQueue<>();`<br>`Queue<Integer> maxHeap = new PriorityQueue<>(Comparator.reverseOrder());` | offer | poll | peek | isEmpty/size |
+| 映射Map | `;` |  |  |  |  |
